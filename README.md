@@ -2,6 +2,10 @@
 
 ## Catálogo dos projetos trabalhados na disciplina de PDSI - ano 2026
 
+### Rumix
+- Equipe: [Gabriel Sinedino de Oliveira](https://github.com/GSO-GPU), [João Paulo Araujo Lima da Silva](https://github.com/dvjpa)
+- Descrição: Administração e gestão de animais e fazenda,promover a inclusão digital no setor rural, aproximando os pequenos agricultores das inovações tecnológicas e oferecendo uma solução simples e prática para comunicação, gestão e comércio.
+- GitHub: https://github.com/dvjpa/Rumix
 ### Site NUARTE-SPP
 - Equipe: [Sabrina Silva](https://github.com/SabrinaSilva-16) e [Sônia Isis](https://github.com/Sunny-Creature)
 - Descrição: Site dedicado ao Núcleo de Artes do Potengi do Instituto Federal do Rio Grande do Norte <i>Campus</i> São Paulo do Potengi (IFRN-SPP), permitindo o público interno e externo de conhecer e acompanhar informações do núcleo.
