@@ -48,4 +48,7 @@
 ### Barber Grid
 - Descrição: Aplicação web acadêmica desenvolvida com Django para consulta de serviços de uma barbearia.
 - Autor: [Álvaro Yuri](https://github.com/alvarogit-ops)
-
+### MedFlow
+- Equipe:[João Emanuel de Souza Gomes](https://github.com/jedsg777)
+- Descrição: O MedFlow é uma plataforma web on-premise em Python/Django para gestão clínica, operacional e financeira de pequenos consultórios, integrando agendamentos sem conflitos, prontuário eletrônico (PEP), inteligência financeira e conformidade com a LGPD.
+- GitHub: https://github.com/jedsg777/clinicaProjeto
